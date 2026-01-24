@@ -174,9 +174,9 @@ WINEPREFIX="$HOME/.wine-gowin" wine "C:\Gowin\Gowin_Vx.x.x\Programmer\bin\progra
 - Si el IDE fue instalado vía Wine, usa la **CLI nativa**.
 - En casos extremos, sustituye la carpeta `Programmer` del IDE por una versión de programador más reciente (mantén copia de seguridad) y prueba desde ahí.
 
-**Programé a FLASH y el diseño anterior sigue corriendo**
-- Borra/erase FLASH desde Programmer y vuelve a programar.
-- Prueba programación a **SRAM** para descartar problemas de cable/velocidad.
+**Programé a Embedded Flash Mode y el diseño anterior sigue corriendo**
+- Borra/erase Embedded Flash Mode desde Programmer y vuelve a programar.
+- Prueba programación a **SRAM Mode** para descartar problemas de cable/velocidad.
 
 **Baudrate/serial sin respuesta**
 - Verifica el baud configurado en tu HDL/ejemplo.
