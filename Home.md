@@ -18,7 +18,9 @@
 - **Versión**: v5 (monociclo).  
 - **Target**: **Tang Nano 9K** (GW1NR‑9C).  
 - **Toolchain**: Gowin EDA (Standard/Education), programador JTAG/USB y `programmer_cli`.  
-- **Periféricos**: `reg_led` (port_out[7:0]), `reg_in` (port_in[7:0]), **SPI** (status/shift/freq), **UART** (rx/tx), **DMEM**.  
+- **Periféricos**: `reg_led rl1` (p10[3:0]), `SPI spi_0` (status/shift/freq), `dmem dmem` (RAM de datos), `reg_in reg_lec1` (port_in[7:0]),
+                   `uart_rx ur0` (UART RX), `reg_led rl2` (semaforo[2:0]), `reg_led rl3` (m_cd[1:0]), `reg_led rl4` (m_pasos[2:0]), 
+                   `reg_led rl5` (m_servo), `reg_led rl6` (fpga_leds [4:0]).
 - **Licencia**: GPLv3.
 
 ## Enlaces rápidos
