@@ -160,7 +160,7 @@ WINEPREFIX="$HOME/.wine-gowin" wine "C:\Gowin\Gowin_Vx.x.x\Programmer\bin\progra
 - Usa otro puerto/cable USB y evita hubs pasivos.
 
 **"GOWIN device not found"**
-- Cambia de **FLASH** a **SRAM** (o viceversa) y vuelve a intentar.
+- Cambia de **Embedded Flash Mode** a **SRAM Mode** (o viceversa) y vuelve a intentar.
 - Desconecta y reconecta la placa; prueba con otra velocidad del programador.
 - Asegúrate de seleccionar **GW1NR‑9C** y que el bitstream corresponde a Nano 9K.
 
