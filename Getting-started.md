@@ -116,7 +116,7 @@ WINEPREFIX="$HOME/.wine-gowin" wine "C:\Gowin\Gowin_Vx.x.x\Programmer\bin\progra
 1. Abre **GOWIN Programmer**.
 2. Conecta la **Tang Nano 9K**.
 3. Selecciona el **dispositivo** (GW1NR‑9C) y el archivo de bitstream (`.fs` o `.gar`).
-4. Elige el **modo** (SRAM/FLASH) según tu flujo.
+4. Elige el **modo** (SRAM Mode/Embedded Flash Mode) según tu flujo.
 5. Presiona **Program** y revisa el log. Si aparece un error de cable/driver, consulta la sección *Solución de problemas*.
 
 ### Opción B — CLI (Programmer CLI)
