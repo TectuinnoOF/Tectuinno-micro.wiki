@@ -4,9 +4,7 @@ Este apartado está dedicado a explicar la arquitectura de nuestro microcontrola
 
 ## Diagrama de Bloques
 
-
-[schematic.pdf](https://github.com/user-attachments/files/24839951/schematic.pdf)
-
+![0](https://github.com/user-attachments/assets/22de655d-2c11-4614-b409-66d87a7550d2)
 
 ### Módulos principales
 
