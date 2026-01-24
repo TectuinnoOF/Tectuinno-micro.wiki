@@ -6,7 +6,7 @@ Este apartado está dedicado a explicar la arquitectura de nuestro microcontrola
 
 ![0](https://github.com/user-attachments/assets/22de655d-2c11-4614-b409-66d87a7550d2)
 
-### Módulos principales
+### Módulos
 
 - reg_in: Permite obtener datos de entrada desde periféricos externos como botones o switches.
 - uart_rx: Encargado de la recepción de datos mediante comunicación UART.
