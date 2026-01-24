@@ -160,7 +160,7 @@ jobs:
 ## 6) Problemas comunes
 - **Device not found / cable open failed**: revisa drivers/`udev`, prueba otro puerto/cable, ejecuta con privilegios.
 - **Timing violations**: reduce frecuencia/constraints, simplifica el diseño o revisa rutas críticas.
-- **Bitstream no persiste**: programa a **FLASH** y verifica operación de borrado/escritura.
+- **Bitstream no persiste**: programa a **Embedded Flash Mode** y verifica operación de borrado/escritura.
 - **Wine sin USB**: confirma `wineusb -l`, mapping `Z:` y permisos sobre `/dev/bus/usb`.
 
 ---
