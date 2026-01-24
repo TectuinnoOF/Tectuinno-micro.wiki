@@ -22,3 +22,12 @@ Este apartado está dedicado a explicar la arquitectura de nuestro microcontrola
 - **reg_led rl4**: Encargado de controlar un motor a pasos, permitiendo movimientos precisos.
 - **reg_led rl5**: Módulo para el control de un servomotor, común en aplicaciones de robótica.
 - **reg_led rl6**: Controla los LEDs integrados en la placa Tang Nano 9K, útiles para pruebas rápidas y visualización de estados.
+
+### Señales de Interconexión
+
+Estas señales son fundamentales para que el procesador pueda comunicarse con las memorias y los periféricos del sistema. Cada una cumple un rol específico dentro del flujo de ejecución:
+
+- **MemWrite**: Señal de control que se activa cuando el procesador necesita realizar una escritura en la memoria de datos.
+- **WriteData**: Contiene el valor que el procesador desea almacenar en la memoria de datos.
+- **DataAdr**: Indica la dirección de memoria o periférico al que se quiere acceder, funcionando como selector de destino.
+ - **ReadData**: Representa la información que el procesador recibe al efectuar una lectura desde la memoria o un periférico.
