@@ -35,10 +35,15 @@ Esta página cubre el flujo de **síntesis/implementación** con **GOWIN® EDA**
 - Genera el archivo **`.fs`** (bitstream) y, si lo deseas, el paquete **`.gar`** (formato contenedor del programador GOWIN) desde el panel **Programmer** o el menú **Export**.
 - Ubicación de salida: el IDE colocará los artefactos en el directorio de implementación del proyecto (varía según tu configuración). Guarda una copia en tu carpeta `bitstream/` si quieres versionarla.
 
-> Consejo: si deseas que el diseño persista incluso despúes de apagar la placa, abre el panel **Programer** dirígete a la sección `Configure Device` y en `Access Mode` selecciona el flujo de **Embedded Flash Mode**. En cambio, para pruebas rápidas y temporales, basta con que selecciones **SRAM Mode**, ya que de esta manera el diseño se carga en memoria volátil y se pierde al reiniciar la placa.
+> Consejo: si deseas que el diseño persista incluso despúes de apagar la placa: 
+> 1. Abre el panel **Programer** dirígete a la sección `Configure Device`. 
 
 <img width="868" height="607" alt="image" src="https://github.com/user-attachments/assets/e21f8339-0aea-4944-810e-d16b3e03ec70" />
+
+> 2. En `Access Mode` selecciona el flujo de **Embedded Flash Mode**.
 <img width="473" height="406" alt="image" src="https://github.com/user-attachments/assets/8b652e9d-3611-40ad-8078-7d6cfa100f8b" />
+
+> Para pruebas rápidas y temporales, basta con que selecciones **SRAM Mode**, ya que de esta manera el diseño se carga en memoria volátil y se pierde al reiniciar la placa.
 
 ---
 
