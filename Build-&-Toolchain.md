@@ -41,7 +41,7 @@ Esta página cubre el flujo de **síntesis/implementación** con **GOWIN® EDA**
 <img width="868" height="607" alt="image" src="https://github.com/user-attachments/assets/e21f8339-0aea-4944-810e-d16b3e03ec70" />
 
 
-> 2. En `Access Mode` selecciona el flujo de **Embedded Flash Mode**.
+> 2. En `Access Mode` selecciona el flujo de **Embedded Flash Mode**, y presiona el boton `save`.
 
 <img width="473" height="406" alt="image" src="https://github.com/user-attachments/assets/8b652e9d-3611-40ad-8078-7d6cfa100f8b" />
 
