@@ -58,7 +58,7 @@ Este apartado está dedicado a explicar la arquitectura de nuestro microcontrola
 - **`reg_led rl6`**  
   Controla los LEDs integrados en la placa Tang Nano 9K, útiles para pruebas rápidas y visualización de estados.
 
-### Señales de Interconexión
+## Señales de Interconexión
 
 Estas señales son fundamentales para que el procesador pueda comunicarse con las memorias y los periféricos del sistema. Cada una cumple un rol específico dentro del flujo de ejecución:
 
