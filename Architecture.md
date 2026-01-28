@@ -66,3 +66,30 @@ Estas señales son fundamentales para que el procesador pueda comunicarse con la
 - **WriteData**: Contiene el valor que el procesador desea almacenar en la memoria de datos.
 - **DataAdr**: Indica la dirección de memoria o periférico al que se quiere acceder, funcionando como selector de destino.
  - **ReadData**: Representa la información que el procesador recibe al efectuar una lectura desde la memoria o un periférico.
+
+## Flujo de Ejecución
+
+El flujo de ejecución comienza desde el momento en que el microcontrolador es cargado en la placa.  
+Su función principal es **buscar y ejecutar las instrucciones** previamente escritas o enviadas.  
+Este proceso se desarrolla en las siguientes etapas:
+
+1. **Búsqueda de la instrucción (Fetch)**  
+   - El contador de programa (**PC**) obtiene la dirección de memoria de la instrucción a ejecutar.  
+   - La instrucción se carga en el **datapath** para su procesamiento dentro del módulo `riscvsingle`.  
+
+
+2. **Decodificación (Decode)**  
+   - La instrucción pasa al módulo **controller**, también integrado en `riscvsingle`.  
+   - El controlador interpreta los campos de la instrucción y activa o desactiva las señales de control que gobiernan los demás módulos.  
+
+3. **Ejecución (Execute)**  
+   - Con base en las señales generadas por el controlador, los módulos del sistema trabajan en conjunto.  
+   - La **ALU** realiza operaciones aritméticas o lógicas, y los buses de datos permiten la correcta interconexión entre CPU, memorias y periféricos.
+
+4. **Acceso a memoria o periféricos (Mem/Periféricos)**  
+   - Según la dirección de memoria utilizada, el sistema puede acceder a la memoria de datos (**dmem**) o a periféricos mapeados.  
+   - Ejemplos de periféricos: LEDs, entradas digitales, módulo SPI, módulo UART, entre otros.
+
+5. **Escritura de resultados (Write‑back)**  
+   - Los resultados generados por la ALU, la lectura de memoria o el valor de `PC+4` se escriben en el banco de registros.  
+   - Este paso asegura que el **PC** avance correctamente y que el procesador continúe con la siguiente instrucción.
