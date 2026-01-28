@@ -1,6 +1,6 @@
-## Lista completa de las instrucciones implementadas
+#Instrucciones soportadas / ISA subset
 
-# Supported Instructions
+## Lista completa de las instrucciones implementadas
 
 | **op**         | **Funct3** | **Funct7** | **Type** | **Instruction**       | **Description**              | **Operation**                                |
 |----------------|------------|------------|----------|-----------------------|------------------------------|----------------------------------------------|
